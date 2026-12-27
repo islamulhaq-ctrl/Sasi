@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed solid forest green for Android maskable safe zone -->
+  <rect width="512" height="512" fill="#14532D"/>
+  <!-- All essential artwork scaled to 72% centered inside 80% safe circle -->
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <rect x="34" y="34" width="444" height="444" rx="70" fill="none" stroke="#EAB308" stroke-width="7" opacity="0.5"/>
+    <path d="M96 368 Q176 332 256 368 T416 368 L416 394 Q336 358 256 394 T96 394 Z" fill="#60A5FA" opacity="0.88"/>
+    <path d="M126 404 Q191 378 256 404 T386 404 L386 420 Q321 394 256 420 T126 420 Z" fill="#FBF9F5" opacity="0.6"/>
+    <path d="M116 254 L256 116 L396 254 L366 254 L256 146 L146 254 Z" fill="#FBF9F5"/>
+    <rect x="190" y="254" width="132" height="14" rx="4" fill="#FBF9F5" opacity="0.9"/>
+    <g transform="translate(256 266)">
+      <rect x="-14" y="-66" width="28" height="132" rx="6" fill="#FACC15" transform="rotate(45)"/>
+      <rect x="-14" y="-66" width="28" height="132" rx="6" fill="#EAB308" transform="rotate(-45)"/>
+      <circle cx="0" cy="0" r="22" fill="#14532D"/>
+      <circle cx="0" cy="0" r="11" fill="#FDE68A"/>
+    </g>
+  </g>
+</svg>

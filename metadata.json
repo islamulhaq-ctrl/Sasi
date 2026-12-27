@@ -1,0 +1,6 @@
+{
+  "name": "Ekologi Budaya Sasi: Negeri Iha Pulau Seram",
+  "description": "Aplikasi edukasi Sasi Interaktif Negeri Iha lengkap dengan Realitas Tertambah (AR) 3D kamera nyata, game konservasi, buku bergambar 120 halaman, dan ekspor Microsoft Word (.docx).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
